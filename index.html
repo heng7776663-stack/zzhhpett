@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pet Lovers Malaysia</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background: linear-gradient(to bottom right, #b3e5fc, #e1f5fe);
+    overflow: hidden;
+  }
+
+  h1 {
+    text-align: center;
+    margin-top: 50px;
+    color: #0277bd;
+    text-shadow: 1px 1px 3px #81d4fa;
+  }
+
+  p.intro {
+    text-align: center;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 600px;
+    font-size: 1.1em;
+    color: #01579b;
+    background-color: rgba(255,255,255,0.6);
+    padding: 15px 20px;
+    border-radius: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+
+  .button-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+    gap: 20px;
+  }
+
+  a.button {
+    text-decoration: none;
+    color: white;
+    background-color: #29b6f6;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-size: 1.2em;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+
+  a.button:hover {
+    background-color: #4fc3f7;
+    transform: scale(1.05);
+  }
+
+  .float {
+    position: absolute;
+    font-size: 2em;
+    opacity: 0.7;
+    animation: float 10s infinite ease-in-out;
+  }
+
+  @keyframes float {
+    0% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-30px) rotate(15deg); }
+    100% { transform: translateY(0) rotate(0deg); }
+  }
+</style>
+</head>
+<body>
+  <h1>🐾 Pet Lovers Malaysia 🐾</h1>
+
+  <p class="intro">
+    🐶 Thinking about getting a pet but feeling a little nervous? <br><br>
+    Don’t worry! This little site will be your <strong>purr-fect</strong> guide 🐱💬 <br>
+    From finding your furry friend 🐾 to learning how to care for them 💕, <br>
+    we’ve got you covered on your journey as a loving pet owner! ✨
+  </p>
+
+  <div class="button-container">
+    <a href="https://www.petfinder.my/" target="_blank" class="button">🐶 Pet Adoption</a>
+    <a href="https://www.vetpartners.com.my/" target="_blank" class="button">🐱 Pet Doctor</a>
+    <a href="https://www.petloverscentre.com.my/" target="_blank" class="button">🐾 Pet Supplies</a>
+    <a href="https://spca.org.my/animal-care/" target="_blank" class="button">🌿 Pet Care Tips</a>
+  </div>
+
+  <script>
+    const icons = ['🐶', '🐱', '🐾'];
+    for (let i = 0; i < 20; i++) {
+      const el = document.createElement('div');
+      el.className = 'float';
+      el.textContent = icons[Math.floor(Math.random() * icons.length)];
+      el.style.left = Math.random() * 100 + 'vw';
+      el.style.top = Math.random() * 100 + 'vh';
+      el.style.animationDelay = Math.random() * 5 + 's';
+      el.style.animationDuration = 8 + Math.random() * 5 + 's';
+      document.body.appendChild(el);
+    }
+  </script>
+</body>
+</html>
